@@ -4,9 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Abolfazl Mahdavi — Architecture Portfolio</title>
-    
-    
-    
+    <link rel="stylesheet" href="fonts/fonts.css">
     <link rel="stylesheet" href="hark.css" />
     <link rel="stylesheet" href="hark-hero.css" />
     <style>
@@ -30,7 +28,6 @@
         border-radius: var(--r-xl);
         background: var(--fill-tertiary);
       }
-      .x-gallery__track figcaption { font-size: var(--size-caption); color: var(--text-secondary); padding: 10px 4px 0; }
       .x-gallery__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
       .x-gallery__count { font: var(--type-caption); color: var(--text-secondary); font-variant-numeric: tabular-nums; }
       .x-gallery__nav { display: flex; gap: 8px; }
@@ -46,7 +43,6 @@
       }
       .x-gallery__bar[hidden] { display: none; }
       .x-gallery--portrait .x-gallery__track img { height: clamp(400px, 48vw, 600px); object-fit: contain; }
-      .x-gallery--portrait .x-gallery__track figcaption { max-width: calc(clamp(400px, 48vw, 600px) * 0.56); }
       .x-gallery--mixed .x-gallery__track img { object-fit: contain; }
       .x-subhead { font: var(--type-label); color: var(--text-secondary); margin: 0 0 12px; }
       .x-sheets__head { margin-top: 24px; }
@@ -56,7 +52,6 @@
       .x-sheets__open { aspect-ratio: 2 / 1; min-height: var(--tap); }
       .x-sheets__open img { display: block; width: 100%; height: 100%; object-fit: contain; }
       .x-sheets__open:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
-      .x-sheets figcaption { font-size: var(--size-caption); color: var(--text-secondary); padding: 10px 4px 0; }
       .x-lightbox { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--fill-primary-on); overflow: auto; }
       .x-lightbox::backdrop { background: var(--fill-primary-on); }
       .x-lightbox__img { display: block; width: auto; max-width: none; min-width: 100%; height: auto; cursor: zoom-out; }
@@ -91,8 +86,7 @@
       .x-contact__lines { display: grid; gap: 6px; font: var(--type-body); }
       .x-contact__lines .x-big { font: var(--type-heading); }
     </style>
-  <link rel="stylesheet" href="fonts/fonts.css">
-</head>
+  </head>
   <body>
     <div class="page" id="top">
       <header class="nav glass" data-auto></header>
@@ -110,7 +104,7 @@
         <section class="stats">
           <div class="stat"><span class="stat__fig">eVolo 2025</span><span class="stat__label">Honorable Mention</span></div>
           <div class="stat"><span class="stat__fig">2nd</span><span class="stat__label">Koocheh national competition</span></div>
-          <div class="stat"><span class="stat__fig">1,000+</span><span class="stat__label">Shiraz Festival entrants; Honorable Mention</span></div>
+          <div class="stat"><span class="stat__fig">Shiraz</span><span class="stat__label">Festival Competition, Honorable Mention</span></div>
           <div class="stat"><span class="stat__fig">6 yrs</span><span class="stat__label">In practice</span></div>
         </section>
 
@@ -122,21 +116,19 @@
           </div>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="The Detritus Engine images">
-              <figure><img src="s_img-004.jpg" alt="Interior of the Detritus Engine elevated refuge" /><figcaption>Refuge interior</figcaption></figure>
-              <figure><img src="s_img-002.jpg" alt="The Detritus Engine, main competition rendering" loading="lazy" /><figcaption>Main competition rendering</figcaption></figure>
-              <figure><img src="s_img-001.jpg" alt="Billboard refuge at night after an earthquake" loading="lazy" /><figcaption>Billboard refuge after an earthquake</figcaption></figure>
-              <figure><img src="s_img-005.jpg" alt="Section through the refuge and metro" loading="lazy" /><figcaption>Section through the refuge and metro</figcaption></figure>
+              <figure><img src="s_img-004.jpg" alt="Interior of the Detritus Engine elevated refuge" /></figure>
+              <figure><img src="s_img-002.jpg" alt="The Detritus Engine, main competition rendering" loading="lazy" /></figure>
+              <figure><img src="s_img-001.jpg" alt="Billboard refuge at night after an earthquake" loading="lazy" /></figure>
+              <figure><img src="s_img-005.jpg" alt="Section through the refuge and metro" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead x-sheets__head">Competition sheets</h3>
           <div class="x-sheets">
             <figure>
               <button type="button" class="x-sheets__open" aria-label="Open sheet 1 full size"><img src="evolo_sheet_01.jpg" alt="The Detritus Engine, competition sheet 1: title rendering, site analysis and diagrams" loading="lazy" /></button>
-              <figcaption>eVolo 2025 submission, sheet 1</figcaption>
             </figure>
             <figure>
               <button type="button" class="x-sheets__open" aria-label="Open sheet 2 full size"><img src="evolo_sheet_02.jpg" alt="The Detritus Engine, competition sheet 2: four-step deployment section and interior renderings" loading="lazy" /></button>
-              <figcaption>Sheet 2</figcaption>
             </figure>
           </div>
           <dialog class="x-lightbox" aria-label="Full-size competition sheet">
@@ -151,14 +143,14 @@
 
         <section class="section" id="shiraz">
           <div class="head">
-            <p class="head__eyebrow">02 · Honorable Mention, Shiraz Festival Competition (1,000+ participants)</p>
+            <p class="head__eyebrow">02 · Honorable Mention, Shiraz Festival Competition</p>
             <h2>Adaptable Modular Units</h2>
             <p class="head__sub">Project lead: Mobin Yousefi</p>
           </div>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Adaptable Modular Units images">
-              <figure><img src="s_img-008.jpg" alt="Modular units, final proposal on the hillside" loading="lazy" /><figcaption>Final proposal on the hillside</figcaption></figure>
-              <figure><img src="s_img-006.jpg" alt="Modular unit configured as a local shop" loading="lazy" /><figcaption>Unit as a local shop</figcaption></figure>
+              <figure><img src="s_img-008.jpg" alt="Modular units, final proposal on the hillside" loading="lazy" /></figure>
+              <figure><img src="s_img-006.jpg" alt="Modular unit configured as a local shop" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -173,11 +165,11 @@
           </div>
           <div class="x-gallery x-gallery--mixed">
             <div class="x-gallery__track" tabindex="0" aria-label="Koocheh images">
-              <figure><img src="koocheh_new_01.jpg" alt="Koocheh street façade with a blue steel frame, seen from a balcony opposite" loading="lazy" /><figcaption>Street façade from across the street</figcaption></figure>
-              <figure><img src="s_img-012.jpg" alt="Koocheh street corner at dusk" loading="lazy" /><figcaption>Street corner at dusk</figcaption></figure>
-              <figure><img src="s_img-009.jpg" alt="Koocheh courtyard with craft stalls" loading="lazy" /><figcaption>Courtyard and craft stalls</figcaption></figure>
-              <figure><img src="s_img-011.jpg" alt="Koocheh street corner in daylight" loading="lazy" /><figcaption>Street corner, daylight</figcaption></figure>
-              <figure><img src="koocheh_new_03.jpg" alt="Koocheh covered steel-framed passage with stairs" loading="lazy" /><figcaption>Covered passage and stairs</figcaption></figure>
+              <figure><img src="koocheh_new_01.jpg" alt="Koocheh street façade with a blue steel frame, seen from a balcony opposite" loading="lazy" /></figure>
+              <figure><img src="s_img-012.jpg" alt="Koocheh street corner at dusk" loading="lazy" /></figure>
+              <figure><img src="s_img-009.jpg" alt="Koocheh courtyard with craft stalls" loading="lazy" /></figure>
+              <figure><img src="s_img-011.jpg" alt="Koocheh street corner in daylight" loading="lazy" /></figure>
+              <figure><img src="koocheh_new_03.jpg" alt="Koocheh covered steel-framed passage with stairs" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -195,86 +187,84 @@
           <h3 class="x-subhead">Façade</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Rezaei Project façade images">
-              <figure><img src="s_img-016.jpg" alt="Rezaei tower rear view with mountains behind" loading="lazy" /><figcaption>Rear view with mountains</figcaption></figure>
-              <figure><img src="rezaei_fac_16.jpg" alt="Rezaei tower rear view seen from the forest" loading="lazy" /><figcaption>Rear view from the forest</figcaption></figure>
-              <figure><img src="rezaei_fac_14.jpg" alt="Rezaei tower at dusk against the mountains" loading="lazy" /><figcaption>Tower at dusk</figcaption></figure>
-              <figure><img src="rezaei_fac_04.jpg" alt="Rezaei tower façade with curved balconies" loading="lazy" /><figcaption>Curved balconies</figcaption></figure>
-              <figure><img src="rezaei_fac_05.jpg" alt="Rezaei tower façade, another view" loading="lazy" /><figcaption>Façade, another view</figcaption></figure>
-              <figure><img src="rezaei_fac_03.jpg" alt="Rezaei tower curved balconies seen looking up" loading="lazy" /><figcaption>Curved balconies looking up</figcaption></figure>
-              <figure><img src="rezaei_fac_07.jpg" alt="Rezaei tower full elevation at night" loading="lazy" /><figcaption>Full elevation at night</figcaption></figure>
-              <figure><img src="rezaei_fac_08.jpg" alt="Rezaei tower elevation by day" loading="lazy" /><figcaption>Elevation by day</figcaption></figure>
-              <figure><img src="rezaei_fac_13.jpg" alt="Rezaei tower lit balconies close-up" loading="lazy" /><figcaption>Lit balconies close-up</figcaption></figure>
-              <figure><img src="s_img-018.jpg" alt="Rezaei tower entrance with a car and the Elit sign" loading="lazy" /><figcaption>Entrance with Elit sign</figcaption></figure>
-              <figure><img src="rezaei_fac_02.jpg" alt="Elit Residence sign at the Rezaei tower" loading="lazy" /><figcaption>Elit Residence sign</figcaption></figure>
-              <figure><img src="rezaei_fac_09.jpg" alt="Rezaei tower marble entrance path" loading="lazy" /><figcaption>Marble entrance path</figcaption></figure>
-              <figure><img src="rezaei_fac_10.jpg" alt="Rezaei tower entrance path with a figure" loading="lazy" /><figcaption>Entrance path with figure</figcaption></figure>
-              <figure><img src="rezaei_fac_11.jpg" alt="Rezaei tower water feature detail" loading="lazy" /><figcaption>Water feature detail</figcaption></figure>
-              <figure><img src="rezaei_fac_12.jpg" alt="Rezaei tower entrance canopy edge" loading="lazy" /><figcaption>Entrance canopy edge</figcaption></figure>
+              <figure><img src="s_img-016.jpg" alt="Rezaei tower rear view with mountains behind" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_16.jpg" alt="Rezaei tower rear view seen from the forest" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_14.jpg" alt="Rezaei tower at dusk against the mountains" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_04.jpg" alt="Rezaei tower façade with curved balconies" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_05.jpg" alt="Rezaei tower façade, another view" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_03.jpg" alt="Rezaei tower curved balconies seen looking up" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_07.jpg" alt="Rezaei tower full elevation at night" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_08.jpg" alt="Rezaei tower elevation by day" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_13.jpg" alt="Rezaei tower lit balconies close-up" loading="lazy" /></figure>
+              <figure><img src="s_img-018.jpg" alt="Rezaei tower entrance with a car and the Elit sign" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_02.jpg" alt="Elit Residence sign at the Rezaei tower" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_09.jpg" alt="Rezaei tower marble entrance path" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_10.jpg" alt="Rezaei tower entrance path with a figure" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_11.jpg" alt="Rezaei tower water feature detail" loading="lazy" /></figure>
+              <figure><img src="rezaei_fac_12.jpg" alt="Rezaei tower entrance canopy edge" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Interiors</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Rezaei Project interior images">
-              <figure><img src="rezaei_int_03.jpg" alt="Rezaei master bedroom with glass-enclosed bathroom" loading="lazy" /><figcaption>Master bedroom with glass-enclosed bathroom</figcaption></figure>
-              <figure><img src="rezaei_int_04.jpg" alt="Rezaei bedroom with cove-lit ceiling" loading="lazy" /><figcaption>Bedroom with cove-lit ceiling</figcaption></figure>
-              <figure><img src="rezaei_int_01.jpg" alt="Rezaei bedroom with timber wall and garden view" loading="lazy" /><figcaption>Timber wall and garden view</figcaption></figure>
-              <figure><img src="rezaei_int_02.jpg" alt="Rezaei bedroom with dark timber wall" loading="lazy" /><figcaption>Bedroom with dark timber wall</figcaption></figure>
+              <figure><img src="rezaei_int_03.jpg" alt="Rezaei master bedroom with glass-enclosed bathroom" loading="lazy" /></figure>
+              <figure><img src="rezaei_int_04.jpg" alt="Rezaei bedroom with cove-lit ceiling" loading="lazy" /></figure>
+              <figure><img src="rezaei_int_01.jpg" alt="Rezaei bedroom with timber wall and garden view" loading="lazy" /></figure>
+              <figure><img src="rezaei_int_02.jpg" alt="Rezaei bedroom with dark timber wall" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Lobby</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Rezaei Project lobby images">
-              <figure><img src="rezaei_lobby_08.jpg" alt="Rezaei lobby lounge with leather sofa and artwork" loading="lazy" /><figcaption>Lounge with leather sofa and artwork</figcaption></figure>
-              <figure><img src="rezaei_lobby_01.jpg" alt="Rezaei lobby entrance with planted glass atrium" loading="lazy" /><figcaption>Entrance with planted glass atrium</figcaption></figure>
-              <figure><img src="rezaei_lobby_03.jpg" alt="Rezaei lobby marble reception desk" loading="lazy" /><figcaption>Marble reception desk</figcaption></figure>
-              <figure><img src="rezaei_lobby_02.jpg" alt="Rezaei lobby lounge on dark herringbone floor with marble panelling" loading="lazy" /><figcaption>Lounge on dark herringbone floor</figcaption></figure>
-              <figure><img src="rezaei_lobby_07.jpg" alt="Rezaei lobby lounge on oak herringbone with dappled light" loading="lazy" /><figcaption>Oak herringbone lounge in dappled light</figcaption></figure>
-              <figure><img src="rezaei_lobby_05.jpg" alt="Rezaei lobby seating beside the marble-clad cinema and pool entry" loading="lazy" /><figcaption>Seating by the cinema and pool entry</figcaption></figure>
-              <figure><img src="rezaei_lobby_04.jpg" alt="Rezaei lobby lounge chairs facing timber and marble wall panels" loading="lazy" /><figcaption>Lounge chairs and wall panelling</figcaption></figure>
-              <figure><img src="rezaei_lobby_06.jpg" alt="Rezaei lobby lounge chairs on dark herringbone in evening light" loading="lazy" /><figcaption>Lounge in evening light</figcaption></figure>
-              <figure><img src="rezaei_lobby_09.jpg" alt="Rezaei timber-clad elevator hall" loading="lazy" /><figcaption>Timber-clad elevator hall</figcaption></figure>
+              <figure><img src="rezaei_lobby_08.jpg" alt="Rezaei lobby lounge with leather sofa and artwork" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_01.jpg" alt="Rezaei lobby entrance with planted glass atrium" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_03.jpg" alt="Rezaei lobby marble reception desk" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_02.jpg" alt="Rezaei lobby lounge on dark herringbone floor with marble panelling" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_07.jpg" alt="Rezaei lobby lounge on oak herringbone with dappled light" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_05.jpg" alt="Rezaei lobby seating beside the marble-clad cinema and pool entry" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_04.jpg" alt="Rezaei lobby lounge chairs facing timber and marble wall panels" loading="lazy" /></figure>
+              <figure><img src="rezaei_lobby_09.jpg" alt="Rezaei timber-clad elevator hall" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Parking</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Rezaei Project parking images">
-              <figure><img src="rezaei_parking_02.jpg" alt="Rezaei parking, car under timber-slat ceiling" loading="lazy" /><figcaption>Car under timber-slat ceiling</figcaption></figure>
-              <figure><img src="rezaei_parking_01.jpg" alt="Rezaei parking hall" loading="lazy" /><figcaption>Parking hall</figcaption></figure>
-              <figure><img src="rezaei_parking_03.jpg" alt="Rezaei parking curved timber ramp" loading="lazy" /><figcaption>Curved timber ramp</figcaption></figure>
+              <figure><img src="rezaei_parking_02.jpg" alt="Rezaei parking, car under timber-slat ceiling" loading="lazy" /></figure>
+              <figure><img src="rezaei_parking_01.jpg" alt="Rezaei parking hall" loading="lazy" /></figure>
+              <figure><img src="rezaei_parking_03.jpg" alt="Rezaei parking curved timber ramp" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Spa, Pool &amp; Gym</h3>
           <div class="x-gallery x-gallery--portrait">
             <div class="x-gallery__track" tabindex="0" aria-label="Rezaei Project spa, pool and gym images">
-              <figure><img src="rezaei_spa_12.jpg" width="768" height="1376" alt="Rezaei pool with stone waterfall wall" loading="lazy" /><figcaption>Pool with stone waterfall</figcaption></figure>
-              <figure><img src="rezaei_spa_14.jpg" width="768" height="1371" alt="Rezaei long pool corridor" loading="lazy" /><figcaption>Long pool corridor</figcaption></figure>
-              <figure><img src="rezaei_spa_18.jpg" width="768" height="1371" alt="Rezaei view across the pool" loading="lazy" /><figcaption>View across the pool</figcaption></figure>
-              <figure><img src="rezaei_spa_21.jpg" width="768" height="1361" alt="Rezaei pool beside the gym" loading="lazy" /><figcaption>Pool beside the gym</figcaption></figure>
-              <figure><img src="rezaei_spa_25.jpg" width="768" height="1354" alt="Rezaei lounge chairs by the pool" loading="lazy" /><figcaption>Lounge chairs by the pool</figcaption></figure>
-              <figure><img src="rezaei_spa_13.jpg" width="768" height="1376" alt="Rezaei timber sauna bench" loading="lazy" /><figcaption>Sauna bench</figcaption></figure>
-              <figure><img src="rezaei_spa_16.jpg" width="768" height="1363" alt="Rezaei sauna with garden view" loading="lazy" /><figcaption>Sauna with garden view</figcaption></figure>
-              <figure><img src="rezaei_spa_17.jpg" width="768" height="1369" alt="Rezaei sauna with tiered timber benches" loading="lazy" /><figcaption>Tiered sauna benches</figcaption></figure>
-              <figure><img src="rezaei_spa_15.jpg" width="768" height="1369" alt="Rezaei timber relaxation corridor" loading="lazy" /><figcaption>Timber relaxation corridor</figcaption></figure>
-              <figure><img src="rezaei_spa_11.jpg" width="768" height="1362" alt="Rezaei spa vanity with robes" loading="lazy" /><figcaption>Vanity with robes</figcaption></figure>
-              <figure><img src="rezaei_spa_10.jpg" width="768" height="1368" alt="Rezaei spa entry corridor" loading="lazy" /><figcaption>Spa entry corridor</figcaption></figure>
-              <figure><img src="rezaei_spa_20.jpg" width="768" height="1365" alt="Rezaei spa lounge with glass-block wall" loading="lazy" /><figcaption>Lounge with glass-block wall</figcaption></figure>
-              <figure><img src="rezaei_spa_22.jpg" width="768" height="1376" alt="Rezaei spa lounge with leather sofa" loading="lazy" /><figcaption>Leather sofa lounge</figcaption></figure>
-              <figure><img src="rezaei_spa_24.jpg" width="768" height="1376" alt="Rezaei leather sofa lounge, alternate view" loading="lazy" /><figcaption>Leather sofa lounge, another view</figcaption></figure>
-              <figure><img src="rezaei_spa_19.jpg" width="768" height="1376" alt="Rezaei glass-block wall with bench" loading="lazy" /><figcaption>Glass-block wall and bench</figcaption></figure>
-              <figure><img src="rezaei_spa_23.jpg" width="768" height="1376" alt="Rezaei glass-block wall detail" loading="lazy" /><figcaption>Glass-block wall detail</figcaption></figure>
-              <figure><img src="rezaei_spa_27.jpg" width="898" height="1600" alt="Rezaei gym" loading="lazy" /><figcaption>Gym</figcaption></figure>
-              <figure><img src="rezaei_spa_28.jpg" width="892" height="1600" alt="Rezaei gym in use" loading="lazy" /><figcaption>Gym in use</figcaption></figure>
-              <figure><img src="rezaei_spa_26.jpg" width="894" height="1600" alt="Rezaei gym with stone wall" loading="lazy" /><figcaption>Gym and stone wall</figcaption></figure>
+              <figure><img src="rezaei_spa_12.jpg" width="768" height="1376" alt="Rezaei pool with stone waterfall wall" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_14.jpg" width="768" height="1371" alt="Rezaei long pool corridor" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_21.jpg" width="768" height="1361" alt="Rezaei pool beside the gym" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_25.jpg" width="768" height="1354" alt="Rezaei lounge chairs by the pool" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_13.jpg" width="768" height="1376" alt="Rezaei timber sauna bench" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_16.jpg" width="768" height="1363" alt="Rezaei sauna with garden view" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_17.jpg" width="768" height="1369" alt="Rezaei sauna with tiered timber benches" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_15.jpg" width="768" height="1369" alt="Rezaei timber relaxation corridor" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_11.jpg" width="768" height="1362" alt="Rezaei spa vanity with robes" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_10.jpg" width="768" height="1368" alt="Rezaei spa entry corridor" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_20.jpg" width="768" height="1365" alt="Rezaei spa lounge with glass-block wall" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_22.jpg" width="768" height="1376" alt="Rezaei spa lounge with leather sofa" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_24.jpg" width="768" height="1376" alt="Rezaei leather sofa lounge, alternate view" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_19.jpg" width="768" height="1376" alt="Rezaei glass-block wall with bench" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_23.jpg" width="768" height="1376" alt="Rezaei glass-block wall detail" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_27.jpg" width="898" height="1600" alt="Rezaei gym" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_28.jpg" width="892" height="1600" alt="Rezaei gym in use" loading="lazy" /></figure>
+              <figure><img src="rezaei_spa_26.jpg" width="894" height="1600" alt="Rezaei gym with stone wall" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Roof Lounge</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Rezaei Project roof lounge images">
-              <figure><img src="rezaei_roof_01.jpg" alt="Rezaei roof lounge bar counter with diners" loading="lazy" /><figcaption>Bar counter with diners</figcaption></figure>
-              <figure><img src="rezaei_roof_05.jpg" alt="Rezaei roof terrace with pebble strip" loading="lazy" /><figcaption>Roof terrace with pebble strip</figcaption></figure>
-              <figure><img src="rezaei_roof_03.jpg" alt="Rezaei roof terrace at sunset under a timber soffit" loading="lazy" /><figcaption>Terrace at sunset under timber soffit</figcaption></figure>
-              <figure><img src="rezaei_roof_06.jpg" alt="Rezaei roof terrace with city view" loading="lazy" /><figcaption>Terrace with city view</figcaption></figure>
-              <figure><img src="rezaei_roof_02.jpg" alt="Rezaei glazed lift lobby with green wall" loading="lazy" /><figcaption>Glazed lift lobby with green wall</figcaption></figure>
+              <figure><img src="rezaei_roof_01.jpg" alt="Rezaei roof lounge bar counter with diners" loading="lazy" /></figure>
+              <figure><img src="rezaei_roof_05.jpg" alt="Rezaei roof terrace with pebble strip" loading="lazy" /></figure>
+              <figure><img src="rezaei_roof_03.jpg" alt="Rezaei roof terrace at sunset under a timber soffit" loading="lazy" /></figure>
+              <figure><img src="rezaei_roof_06.jpg" alt="Rezaei roof terrace with city view" loading="lazy" /></figure>
+              <figure><img src="rezaei_roof_02.jpg" alt="Rezaei glazed lift lobby with green wall" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -289,8 +279,8 @@
           </div>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Refahi lobby images">
-              <figure><img src="s_img-023.jpg" alt="Refahi main lobby with textured wall" loading="lazy" /><figcaption>Main lobby</figcaption></figure>
-              <figure><img src="s_img-024.jpg" alt="Refahi lobby lift area" loading="lazy" /><figcaption>Lift area</figcaption></figure>
+              <figure><img src="s_img-023.jpg" alt="Refahi main lobby with textured wall" loading="lazy" /></figure>
+              <figure><img src="s_img-024.jpg" alt="Refahi lobby lift area" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -305,17 +295,17 @@
           </div>
           <div class="x-gallery x-gallery--mixed">
             <div class="x-gallery__track" tabindex="0" aria-label="Fima office images">
-              <figure><img src="s_img-027.jpg" alt="Fima office meeting room" loading="lazy" /><figcaption>Meeting room</figcaption></figure>
-              <figure><img src="s_img-031.jpg" alt="Fima central planter and seating" loading="lazy" /><figcaption>Central planter and seating</figcaption></figure>
-              <figure><img src="s_img-028.jpg" alt="Fima workstations" loading="lazy" /><figcaption>Workstations</figcaption></figure>
-              <figure><img src="fima_01.jpg" alt="Fima glass cylinder room with a tree and ring light" loading="lazy" /><figcaption>Glass cylinder room</figcaption></figure>
-              <figure><img src="fima_05.jpg" alt="Fima corridor looking toward the tree pod" loading="lazy" /><figcaption>Corridor to the tree pod</figcaption></figure>
-              <figure><img src="fima_06.jpg" alt="A man reading on the Fima timber tree bench" loading="lazy" /><figcaption>Timber tree bench</figcaption></figure>
-              <figure><img src="fima_07.jpg" alt="Fima round meeting table with a screen" loading="lazy" /><figcaption>Round meeting table</figcaption></figure>
-              <figure><img src="fima_08.jpg" alt="Fima meeting room seen from above" loading="lazy" /><figcaption>Meeting room from above</figcaption></figure>
-              <figure><img src="fima_09.jpg" alt="Fima long meeting table by the window" loading="lazy" /><figcaption>Long table by the window</figcaption></figure>
-              <figure><img src="fima_04.jpg" alt="Fima white corridor with a red pod" loading="lazy" /><figcaption>White corridor, red pod</figcaption></figure>
-              <figure><img src="fima_11.jpg" alt="Fima workstation detail" loading="lazy" /><figcaption>Workstation detail</figcaption></figure>
+              <figure><img src="s_img-027.jpg" alt="Fima office meeting room" loading="lazy" /></figure>
+              <figure><img src="s_img-031.jpg" alt="Fima central planter and seating" loading="lazy" /></figure>
+              <figure><img src="s_img-028.jpg" alt="Fima workstations" loading="lazy" /></figure>
+              <figure><img src="fima_01.jpg" alt="Fima glass cylinder room with a tree and ring light" loading="lazy" /></figure>
+              <figure><img src="fima_05.jpg" alt="Fima corridor looking toward the tree pod" loading="lazy" /></figure>
+              <figure><img src="fima_06.jpg" alt="A man reading on the Fima timber tree bench" loading="lazy" /></figure>
+              <figure><img src="fima_07.jpg" alt="Fima round meeting table with a screen" loading="lazy" /></figure>
+              <figure><img src="fima_08.jpg" alt="Fima meeting room seen from above" loading="lazy" /></figure>
+              <figure><img src="fima_09.jpg" alt="Fima long meeting table by the window" loading="lazy" /></figure>
+              <figure><img src="fima_04.jpg" alt="Fima white corridor with a red pod" loading="lazy" /></figure>
+              <figure><img src="fima_11.jpg" alt="Fima workstation detail" loading="lazy" /></figure>
             </div>
           </div>
         </section>
@@ -327,18 +317,18 @@
           </div>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Mojo Office images">
-              <figure><img src="mojo_01.jpg" alt="Mojo Office lounge with timber slatted ceiling" loading="lazy" /><figcaption>Lounge with timber slatted ceiling</figcaption></figure>
-              <figure><img src="mojo_02.jpg" alt="Mojo Office lounge" loading="lazy" /><figcaption>Lounge</figcaption></figure>
-              <figure><img src="mojo_03.jpg" alt="Mojo Office lounge, wide view" loading="lazy" /><figcaption>Lounge, wide view</figcaption></figure>
-              <figure><img src="mojo_04.jpg" alt="Mojo Office kitchen bar" loading="lazy" /><figcaption>Kitchen bar</figcaption></figure>
-              <figure><img src="mojo_05.jpg" alt="Mojo Office workspace" loading="lazy" /><figcaption>Workspace</figcaption></figure>
-              <figure><img src="mojo_06.jpg" alt="Mojo Office workstations" loading="lazy" /><figcaption>Workstations</figcaption></figure>
-              <figure><img src="mojo_07.jpg" alt="Mojo Office open plan" loading="lazy" /><figcaption>Open plan</figcaption></figure>
-              <figure><img src="mojo_08.jpg" alt="Mojo Office workstations, close view" loading="lazy" /><figcaption>Workstations, close view</figcaption></figure>
-              <figure><img src="mojo_09.jpg" alt="Mojo Office workstations from another angle" loading="lazy" /><figcaption>Workstations</figcaption></figure>
-              <figure><img src="mojo_10.jpg" alt="Mojo Office workspace from another angle" loading="lazy" /><figcaption>Workspace</figcaption></figure>
-              <figure><img src="mojo_11.jpg" alt="Mojo Office white-tiled kitchen counter" loading="lazy" /><figcaption>Kitchen counter</figcaption></figure>
-              <figure><img src="mojo_12.jpg" alt="Mojo Office open plan from another angle" loading="lazy" /><figcaption>Open plan</figcaption></figure>
+              <figure><img src="mojo_01.jpg" alt="Mojo Office lounge with timber slatted ceiling" loading="lazy" /></figure>
+              <figure><img src="mojo_02.jpg" alt="Mojo Office lounge" loading="lazy" /></figure>
+              <figure><img src="mojo_03.jpg" alt="Mojo Office lounge, wide view" loading="lazy" /></figure>
+              <figure><img src="mojo_04.jpg" alt="Mojo Office kitchen bar" loading="lazy" /></figure>
+              <figure><img src="mojo_05.jpg" alt="Mojo Office workspace" loading="lazy" /></figure>
+              <figure><img src="mojo_06.jpg" alt="Mojo Office workstations" loading="lazy" /></figure>
+              <figure><img src="mojo_07.jpg" alt="Mojo Office open plan" loading="lazy" /></figure>
+              <figure><img src="mojo_08.jpg" alt="Mojo Office workstations, close view" loading="lazy" /></figure>
+              <figure><img src="mojo_09.jpg" alt="Mojo Office workstations from another angle" loading="lazy" /></figure>
+              <figure><img src="mojo_10.jpg" alt="Mojo Office workspace from another angle" loading="lazy" /></figure>
+              <figure><img src="mojo_11.jpg" alt="Mojo Office white-tiled kitchen counter" loading="lazy" /></figure>
+              <figure><img src="mojo_12.jpg" alt="Mojo Office open plan from another angle" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -353,10 +343,10 @@
           </div>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Villa Shahriar images">
-              <figure><img src="villa_03.jpg" alt="Villa Shahriar courtyard and pool at dusk" loading="lazy" /><figcaption>Courtyard and pool at dusk</figcaption></figure>
-              <figure><img src="villa_01.jpg" alt="Villa Shahriar street façade" loading="lazy" /><figcaption>Street façade</figcaption></figure>
-              <figure><img src="villa_02.jpg" alt="Villa Shahriar street façade, wide view" loading="lazy" /><figcaption>Street façade, wide</figcaption></figure>
-              <figure><img src="villa_04.jpg" alt="Villa Shahriar entrance and garage" loading="lazy" /><figcaption>Entrance and garage</figcaption></figure>
+              <figure><img src="villa_03.jpg" alt="Villa Shahriar courtyard and pool at dusk" loading="lazy" /></figure>
+              <figure><img src="villa_01.jpg" alt="Villa Shahriar street façade" loading="lazy" /></figure>
+              <figure><img src="villa_02.jpg" alt="Villa Shahriar street façade, wide view" loading="lazy" /></figure>
+              <figure><img src="villa_04.jpg" alt="Villa Shahriar entrance and garage" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -372,33 +362,33 @@
           <h3 class="x-subhead">Façade</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Mirzaei Project façade images">
-              <figure><img src="mirzaei_facade_05.jpg" alt="Mirzaei tower at dusk, looking up" loading="lazy" /><figcaption>The tower at dusk, looking up</figcaption></figure>
-              <figure><img src="mirzaei_facade_01.jpg" alt="Mirzaei tower full street elevation by day" loading="lazy" /><figcaption>Street elevation</figcaption></figure>
-              <figure><img src="mirzaei_facade_04.jpg" alt="Mirzaei tower full street elevation, second view" loading="lazy" /><figcaption>Street elevation, second view</figcaption></figure>
-              <figure><img src="mirzaei_facade_03.jpg" alt="Mirzaei tower glass-fronted ground-floor entrance" loading="lazy" /><figcaption>Ground-floor entrance</figcaption></figure>
-              <figure><img src="mirzaei_facade_06.jpg" alt="Mirzaei entrance canopy close-up" loading="lazy" /><figcaption>Entrance canopy</figcaption></figure>
-              <figure><img src="mirzaei_facade_02.jpg" alt="Mirzaei glazed balcony detail at sunset" loading="lazy" /><figcaption>Glazed balcony at sunset</figcaption></figure>
+              <figure><img src="mirzaei_facade_05.jpg" alt="Mirzaei tower at dusk, looking up" loading="lazy" /></figure>
+              <figure><img src="mirzaei_facade_01.jpg" alt="Mirzaei tower full street elevation by day" loading="lazy" /></figure>
+              <figure><img src="mirzaei_facade_04.jpg" alt="Mirzaei tower full street elevation, second view" loading="lazy" /></figure>
+              <figure><img src="mirzaei_facade_03.jpg" alt="Mirzaei tower glass-fronted ground-floor entrance" loading="lazy" /></figure>
+              <figure><img src="mirzaei_facade_06.jpg" alt="Mirzaei entrance canopy close-up" loading="lazy" /></figure>
+              <figure><img src="mirzaei_facade_02.jpg" alt="Mirzaei glazed balcony detail at sunset" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Lobby</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Mirzaei Project lobby images">
-              <figure><img src="mirzaei_lobby_03.jpg" alt="Mirzaei lobby seating around a round planter" loading="lazy" /><figcaption>Seating and round planter</figcaption></figure>
-              <figure><img src="mirzaei_lobby_02.jpg" alt="Mirzaei lobby long view with a person walking through" loading="lazy" /><figcaption>Lobby, long view</figcaption></figure>
-              <figure><img src="mirzaei_lobby_01.jpg" alt="Mirzaei lobby looking toward the elevators" loading="lazy" /><figcaption>Toward the elevators</figcaption></figure>
-              <figure><img src="mirzaei_lobby_05.jpg" alt="Mirzaei lobby looking toward reception" loading="lazy" /><figcaption>Toward reception</figcaption></figure>
-              <figure><img src="mirzaei_lobby_04.jpg" alt="Mirzaei stone reception desk close-up" loading="lazy" /><figcaption>Reception desk detail</figcaption></figure>
+              <figure><img src="mirzaei_lobby_03.jpg" alt="Mirzaei lobby seating around a round planter" loading="lazy" /></figure>
+              <figure><img src="mirzaei_lobby_02.jpg" alt="Mirzaei lobby long view with a person walking through" loading="lazy" /></figure>
+              <figure><img src="mirzaei_lobby_01.jpg" alt="Mirzaei lobby looking toward the elevators" loading="lazy" /></figure>
+              <figure><img src="mirzaei_lobby_05.jpg" alt="Mirzaei lobby looking toward reception" loading="lazy" /></figure>
+              <figure><img src="mirzaei_lobby_04.jpg" alt="Mirzaei stone reception desk close-up" loading="lazy" /></figure>
             </div>
           </div>
           <h3 class="x-subhead">Units</h3>
           <div class="x-gallery">
             <div class="x-gallery__track" tabindex="0" aria-label="Mirzaei Project unit images">
-              <figure><img src="mirzaei_unit_05.jpg" alt="Mirzaei unit lounge with sofa" loading="lazy" /><figcaption>Lounge with sofa</figcaption></figure>
-              <figure><img src="mirzaei_unit_02.jpg" alt="Mirzaei unit executive office" loading="lazy" /><figcaption>Executive office</figcaption></figure>
-              <figure><img src="mirzaei_unit_03.jpg" alt="Mirzaei unit desk detail" loading="lazy" /><figcaption>Desk detail</figcaption></figure>
-              <figure><img src="mirzaei_unit_01.jpg" alt="Mirzaei unit meeting room" loading="lazy" /><figcaption>Meeting room</figcaption></figure>
-              <figure><img src="mirzaei_unit_06.jpg" alt="Mirzaei unit lounge and reception corridor" loading="lazy" /><figcaption>Lounge and reception corridor</figcaption></figure>
-              <figure><img src="mirzaei_unit_04.jpg" alt="Mirzaei unit timber kitchenette" loading="lazy" /><figcaption>Timber kitchenette</figcaption></figure>
+              <figure><img src="mirzaei_unit_05.jpg" alt="Mirzaei unit lounge with sofa" loading="lazy" /></figure>
+              <figure><img src="mirzaei_unit_02.jpg" alt="Mirzaei unit executive office" loading="lazy" /></figure>
+              <figure><img src="mirzaei_unit_03.jpg" alt="Mirzaei unit desk detail" loading="lazy" /></figure>
+              <figure><img src="mirzaei_unit_01.jpg" alt="Mirzaei unit meeting room" loading="lazy" /></figure>
+              <figure><img src="mirzaei_unit_06.jpg" alt="Mirzaei unit lounge and reception corridor" loading="lazy" /></figure>
+              <figure><img src="mirzaei_unit_04.jpg" alt="Mirzaei unit timber kitchenette" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -413,22 +403,22 @@
           </div>
           <div class="x-gallery x-gallery--portrait">
             <div class="x-gallery__track" tabindex="0" aria-label="Rostamani Office images">
-              <figure><img src="rostamani_01.jpg" width="768" height="1367" alt="Rostamani executive office under a black mirrored ceiling recess, by day" loading="lazy" /><figcaption>Executive office under the mirrored ceiling, day</figcaption></figure>
-              <figure><img src="rostamani_02.jpg" width="768" height="1367" alt="Rostamani executive office under the mirrored ceiling, at night" loading="lazy" /><figcaption>Executive office under the mirrored ceiling, night</figcaption></figure>
-              <figure><img src="rostamani_03.jpg" width="768" height="1367" alt="Rostamani marble desk on herringbone oak, by day" loading="lazy" /><figcaption>Marble desk, day</figcaption></figure>
-              <figure><img src="rostamani_04.jpg" width="768" height="1367" alt="Rostamani marble desk on herringbone oak, at night" loading="lazy" /><figcaption>Marble desk, night</figcaption></figure>
-              <figure><img src="rostamani_05.jpg" width="768" height="1367" alt="Rostamani marble desk and leather chair beneath the mirrored ceiling" loading="lazy" /><figcaption>Desk beneath the mirrored ceiling</figcaption></figure>
-              <figure><img src="rostamani_06.jpg" width="768" height="1367" alt="Rostamani glass meeting table with upholstered chairs" loading="lazy" /><figcaption>Meeting table</figcaption></figure>
-              <figure><img src="rostamani_07.jpg" width="768" height="1367" alt="Rostamani leather bench before a glass partition with shelving" loading="lazy" /><figcaption>Leather bench and glass partition</figcaption></figure>
-              <figure><img src="rostamani_08.jpg" width="768" height="1376" alt="Rostamani lounge with leather sofas and a travertine TV wall" loading="lazy" /><figcaption>Lounge with TV wall</figcaption></figure>
-              <figure><img src="rostamani_09.jpg" width="768" height="1367" alt="Rostamani desk on herringbone oak with city views" loading="lazy" /><figcaption>Desk on herringbone oak</figcaption></figure>
-              <figure><img src="rostamani_10.jpg" width="768" height="1367" alt="Rostamani lounge with leather armchairs on travertine" loading="lazy" /><figcaption>Lounge with leather armchairs</figcaption></figure>
-              <figure><img src="rostamani_11.jpg" width="768" height="1376" alt="Rostamani corner desk beside black cabinetry and full-height windows" loading="lazy" /><figcaption>Corner desk and black cabinetry</figcaption></figure>
-              <figure><img src="rostamani_12.jpg" width="768" height="1376" alt="Rostamani desk beyond a tinted glass partition" loading="lazy" /><figcaption>Desk beyond the glass partition</figcaption></figure>
-              <figure><img src="rostamani_13.jpg" width="768" height="1367" alt="Rostamani travertine TV wall with floor lamp" loading="lazy" /><figcaption>TV wall</figcaption></figure>
-              <figure><img src="rostamani_14.jpg" width="768" height="1367" alt="Rostamani tufted leather bench before open shelving" loading="lazy" /><figcaption>Leather bench and open shelving</figcaption></figure>
-              <figure><img src="rostamani_15.jpg" width="768" height="1367" alt="Rostamani lit display shelving with leather doors" loading="lazy" /><figcaption>Display shelving</figcaption></figure>
-              <figure><img src="rostamani_16.jpg" width="768" height="1367" alt="Rostamani travertine wall with TV and curved column" loading="lazy" /><figcaption>Travertine wall and curved column</figcaption></figure>
+              <figure><img src="rostamani_01.jpg" width="768" height="1367" alt="Rostamani executive office under a black mirrored ceiling recess, by day" loading="lazy" /></figure>
+              <figure><img src="rostamani_02.jpg" width="768" height="1367" alt="Rostamani executive office under the mirrored ceiling, at night" loading="lazy" /></figure>
+              <figure><img src="rostamani_03.jpg" width="768" height="1367" alt="Rostamani marble desk on herringbone oak, by day" loading="lazy" /></figure>
+              <figure><img src="rostamani_04.jpg" width="768" height="1367" alt="Rostamani marble desk on herringbone oak, at night" loading="lazy" /></figure>
+              <figure><img src="rostamani_05.jpg" width="768" height="1367" alt="Rostamani marble desk and leather chair beneath the mirrored ceiling" loading="lazy" /></figure>
+              <figure><img src="rostamani_06.jpg" width="768" height="1367" alt="Rostamani glass meeting table with upholstered chairs" loading="lazy" /></figure>
+              <figure><img src="rostamani_07.jpg" width="768" height="1367" alt="Rostamani leather bench before a glass partition with shelving" loading="lazy" /></figure>
+              <figure><img src="rostamani_08.jpg" width="768" height="1376" alt="Rostamani lounge with leather sofas and a travertine TV wall" loading="lazy" /></figure>
+              <figure><img src="rostamani_09.jpg" width="768" height="1367" alt="Rostamani desk on herringbone oak with city views" loading="lazy" /></figure>
+              <figure><img src="rostamani_10.jpg" width="768" height="1367" alt="Rostamani lounge with leather armchairs on travertine" loading="lazy" /></figure>
+              <figure><img src="rostamani_11.jpg" width="768" height="1376" alt="Rostamani corner desk beside black cabinetry and full-height windows" loading="lazy" /></figure>
+              <figure><img src="rostamani_12.jpg" width="768" height="1376" alt="Rostamani desk beyond a tinted glass partition" loading="lazy" /></figure>
+              <figure><img src="rostamani_13.jpg" width="768" height="1367" alt="Rostamani travertine TV wall with floor lamp" loading="lazy" /></figure>
+              <figure><img src="rostamani_14.jpg" width="768" height="1367" alt="Rostamani tufted leather bench before open shelving" loading="lazy" /></figure>
+              <figure><img src="rostamani_15.jpg" width="768" height="1367" alt="Rostamani lit display shelving with leather doors" loading="lazy" /></figure>
+              <figure><img src="rostamani_16.jpg" width="768" height="1367" alt="Rostamani travertine wall with TV and curved column" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
@@ -443,15 +433,15 @@
           </div>
           <div class="x-gallery x-gallery--portrait">
             <div class="x-gallery__track" tabindex="0" aria-label="Yalu Project images">
-              <figure><img src="d_06.jpg" width="1400" height="1400" alt="Yalu Project curved cantilevered balcony over the pool" loading="lazy" /><figcaption>Curved cantilevered balcony over the pool</figcaption></figure>
-              <figure><img src="d_05.jpg" width="1400" height="1400" alt="Yalu Project sunken lounge by the pool" loading="lazy" /><figcaption>Sunken lounge by the pool</figcaption></figure>
-              <figure><img src="d_02.jpg" width="788" height="1400" alt="Yalu Project timber-soffit terraces above the palm-planted pool" loading="lazy" /><figcaption>Timber-soffit terraces above the pool</figcaption></figure>
-              <figure><img src="d_01.jpg" width="788" height="1400" alt="Yalu Project curved balcony on tapered columns beside the pool" loading="lazy" /><figcaption>Curved balcony on tapered columns</figcaption></figure>
-              <figure><img src="d_03.jpg" width="788" height="1400" alt="Yalu Project stepped curved volumes and pool at sunset" loading="lazy" /><figcaption>Stepped volumes and pool at sunset</figcaption></figure>
-              <figure><img src="d_07.jpg" width="788" height="1400" alt="Yalu Project glazed living level seen from the water" loading="lazy" /><figcaption>Glazed living level from the water</figcaption></figure>
-              <figure><img src="d_09.jpg" width="788" height="1400" alt="Yalu Project tapered white column rising from the pool edge" loading="lazy" /><figcaption>Tapered column at the pool edge</figcaption></figure>
-              <figure><img src="d_04.jpg" width="788" height="1400" alt="Yalu Project shaded terrace" loading="lazy" /><figcaption>Shaded terrace</figcaption></figure>
-              <figure><img src="d_10.jpg" width="788" height="1400" alt="Yalu Project aerial view of the pool edge" loading="lazy" /><figcaption>Aerial view of the pool edge</figcaption></figure>
+              <figure><img src="d_06.jpg" width="1400" height="1400" alt="Yalu Project curved cantilevered balcony over the pool" loading="lazy" /></figure>
+              <figure><img src="d_05.jpg" width="1400" height="1400" alt="Yalu Project sunken lounge by the pool" loading="lazy" /></figure>
+              <figure><img src="d_02.jpg" width="788" height="1400" alt="Yalu Project timber-soffit terraces above the palm-planted pool" loading="lazy" /></figure>
+              <figure><img src="d_01.jpg" width="788" height="1400" alt="Yalu Project curved balcony on tapered columns beside the pool" loading="lazy" /></figure>
+              <figure><img src="d_03.jpg" width="788" height="1400" alt="Yalu Project stepped curved volumes and pool at sunset" loading="lazy" /></figure>
+              <figure><img src="d_07.jpg" width="788" height="1400" alt="Yalu Project glazed living level seen from the water" loading="lazy" /></figure>
+              <figure><img src="d_09.jpg" width="788" height="1400" alt="Yalu Project tapered white column rising from the pool edge" loading="lazy" /></figure>
+              <figure><img src="d_04.jpg" width="788" height="1400" alt="Yalu Project shaded terrace" loading="lazy" /></figure>
+              <figure><img src="d_10.jpg" width="788" height="1400" alt="Yalu Project aerial view of the pool edge" loading="lazy" /></figure>
             </div>
           </div>
           <div class="prose">
